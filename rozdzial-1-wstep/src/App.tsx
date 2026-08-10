@@ -15,6 +15,7 @@ function App() {
         <section className='flex flex-col justify-center items-center border border-gray-200 rounded-lg p-16 shadow-sm w-full max-w-3xl'>
           <h2>Zadanie domowe</h2>
 
+            <ProjectCard title={"Tytuł"} description={"Opis"} technologies={[{id: "1c", name: "Technologia 1c"}, {id: "2a", name: "Technologia 2a"}]}/>
         </section>
       </main>
 
