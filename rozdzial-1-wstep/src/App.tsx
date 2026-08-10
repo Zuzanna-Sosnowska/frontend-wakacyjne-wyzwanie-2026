@@ -1,6 +1,25 @@
 import { Sun } from 'lucide-react'
 import './App.css'
 import ProjectCard from "./ProjectCard.tsx";
+import { useState } from 'react';
+
+function MyCustomButton() {
+    const [text, setText] = useState("W trakcie");
+
+    return (
+        <>
+            <button
+                type="button"
+                style={{color: "white",
+                    backgroundColor: "DodgerBlue",
+                    padding: "10px",
+                    fontFamily: "Sans-Serif"}}
+                onClick={() => setText("Ukończony")}
+
+            >{text}</button>
+        </>
+    )
+}
 
 function App() {
   
@@ -16,6 +35,8 @@ function App() {
           <h2>Zadanie domowe</h2>
 
             <ProjectCard title={"Tytuł"} description={"Opis"} technologies={[{id: "1c", name: "Technologia 1c"}, {id: "2a", name: "Technologia 2a"}]}/>
+            <MyCustomButton />
+
         </section>
       </main>
 
