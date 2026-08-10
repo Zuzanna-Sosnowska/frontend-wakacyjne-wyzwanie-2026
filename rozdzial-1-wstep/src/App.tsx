@@ -1,5 +1,6 @@
 import { Sun } from 'lucide-react'
 import './App.css'
+import ProjectCard from "./ProjectCard.tsx";
 
 function App() {
   
