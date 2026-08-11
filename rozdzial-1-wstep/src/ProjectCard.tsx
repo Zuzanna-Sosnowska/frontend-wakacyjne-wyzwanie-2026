@@ -18,6 +18,7 @@ function ProjectCard(props: ProjectCardProps) {
         <p>Opis zadania: {props.description}</p>
         <p>Technologie: {props.technologies.map((tech) => JSON.stringify(tech) + ", ")}</p>
         <p>Technologie: <ul>{props.technologies.map((tech) => <li>{"id: " + tech.id + ", nazwa: " + tech.name}</li>)}</ul></p>
+        <MyCustomButton></MyCustomButton>
     </>
     );
 }
