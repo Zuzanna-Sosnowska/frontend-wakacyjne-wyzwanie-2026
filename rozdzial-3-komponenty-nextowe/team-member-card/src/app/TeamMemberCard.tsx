@@ -37,11 +37,12 @@ function TeamMemberCard(props: TeamMemberCardProps) {
                 </div>
                 <div className="flex items-center justify-center ">
                     <Image
-                          className="dark:invert h-50 "
-                          src="/user-avatar-filled.svg"
+                          className="w-full h-full object-cover"
+                          src="/profile-picture.jpg"
                           alt="user avatar"
                           width={800}
                           height={800}
+                          loading="eager"
                           priority
                         />
                 </div>
