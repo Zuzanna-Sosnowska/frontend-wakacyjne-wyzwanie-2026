@@ -1,0 +1,41 @@
+import Image from "next/image";
+
+
+interface TeamMemberCardProps {
+    name: string;
+    role: string;
+    bio: string;
+    skills: string[];
+}
+
+function TeamMemberCard(props: TeamMemberCardProps) {
+    return (
+            <div className="flex flex-col-reverse bg-linear-to-r from-blue-900 to-blue-500 rounded-lg font-mono sm:max-w-10/12 lg:max-w-1/2 m-5 p-5 sm:flex-row ">
+                <div className="pr-0 sm:pr-7 min-w-2/3">
+                    <h1 className="text-center text-3xl font-bold">{props.name}</h1>
+                    <h2 className="text-center text-xl italic font-medium mb-5">{props.role}</h2>
+                    <p className="text-justify text-base mb-5">{props.bio}</p>
+                    <div>
+                        <h3 className="text-lg font-medium ">Umiejętności</h3>
+                        <ul className="list-disc list-inside">
+                            {props.skills.map((skill) => (
+                                <li key={skill}>{skill}</li>
+                            ))}
+                        </ul>
+                    </div>
+                </div>
+                <div className="flex items-center justify-center ">
+                    <Image
+                          className="dark:invert h-50 "
+                          src="/user-avatar-filled.svg"
+                          alt="user avatar"
+                          width={800}
+                          height={800}
+                          priority
+                        />
+                </div>
+            </div>
+    );
+}
+
+export default TeamMemberCard
