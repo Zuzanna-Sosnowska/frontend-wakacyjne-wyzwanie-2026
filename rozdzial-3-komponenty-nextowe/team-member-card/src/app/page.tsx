@@ -1,5 +1,6 @@
 import TeamMemberCard from "@/app/TeamMemberCard";
 import LearnMoreButton from "@/app/LearnMoreButton"
+import Script from "next/script";
 
 
 export default function Home() {
@@ -15,6 +16,10 @@ export default function Home() {
           <LearnMoreButton
               link={"https://solvro.pwr.edu.pl/pl/"}>
           </LearnMoreButton>
+
+          <Script>
+              {`alert("Witaj na stronie!")`}
+          </Script>
       </div>
   );
 }
