@@ -28,14 +28,14 @@ function TeamMemberCard(props: TeamMemberCardProps) {
                     <p className="text-justify text-base mb-5">{props.bio}</p>
                     <div>
                         <h3 className="text-lg font-medium ">Umiejętności</h3>
-                        <ul className="list-disc list-inside">
+                        <ul className="list-disc list-inside mb-5">
                             {props.skills.map((skill) => (
                                 <li key={skill}>{skill}</li>
                             ))}
                         </ul>
                     </div>
                 </div>
-                <div className="flex items-center justify-center ">
+                <div className="flex items-center justify-center relative aspect-square object-cover mb-3">
                     <Image
                           className="w-full h-full object-cover"
                           src="/profile-picture.jpg"
