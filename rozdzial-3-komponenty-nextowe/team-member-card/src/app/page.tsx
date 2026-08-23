@@ -1,4 +1,6 @@
 import TeamMemberCard from "@/app/TeamMemberCard";
+import LearnMoreButton from "@/app/LearnMoreButton"
+
 
 export default function Home() {
   return (
@@ -9,6 +11,10 @@ export default function Home() {
               role={"uczestniczka Letniego Wyzwania Solvro"}
               skills={["Żonglowanie", "Gwizdanie", "Gra na skrzypcach"]}>
           </TeamMemberCard>
+
+          <LearnMoreButton
+              link={"https://solvro.pwr.edu.pl/pl/"}>
+          </LearnMoreButton>
       </div>
   );
 }
